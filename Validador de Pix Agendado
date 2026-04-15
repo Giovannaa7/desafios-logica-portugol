@@ -1,0 +1,23 @@
+algoritmo "pix"
+var
+   valor, saldo, cheque: real
+inicio
+   escreva("Digite o valor da transferencia: ")
+   leia(valor)
+
+   escreva("Digite seu saldo: ")
+   leia(saldo)
+
+   se (saldo >= valor) entao
+      escreva("Transacao realizada")
+   senao
+      escreva("Digite o valor do cheque especial: ")
+      leia(cheque)
+
+      se (saldo + cheque >= valor) entao
+         escreva("Transacao via Cheque Especial")
+      senao
+         escreva("Saldo insuficiente")
+      fimse
+   fimse
+fimalgoritmo

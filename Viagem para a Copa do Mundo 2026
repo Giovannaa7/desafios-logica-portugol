@@ -1,0 +1,13 @@
+algoritmo "copa"
+var
+   valor: real
+inicio
+   escreva("Digite o valor acumulado: ")
+   leia(valor)
+
+   se (valor >= 25000) entao
+      escreva("Partiu America do Norte")
+   senao
+      escreva("Falta: ", 25000 - valor)
+   fimse
+fimalgoritmo

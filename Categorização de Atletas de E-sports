@@ -1,0 +1,21 @@
+algoritmo "esports"
+var
+   idade: inteiro
+inicio
+   escreva("Digite a idade: ")
+   leia(idade)
+
+   se (idade >= 12 e idade <= 14) entao
+      escreva("Mirim")
+   senao
+      se (idade >= 15 e idade <= 17) entao
+         escreva("Junior")
+      senao
+         se (idade >= 18 e idade <= 25) entao
+            escreva("Profissional")
+         senao
+            escreva("Master")
+         fimse
+      fimse
+   fimse
+fimalgoritmo
